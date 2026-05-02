@@ -1,0 +1,125 @@
+.about-header {
+  background-color: var(--primary-navy);
+  color: var(--white);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.header-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.about-card ul {
+  margin-top: 1.5rem;
+  padding-left: 1.5rem;
+}
+
+.about-card li {
+  margin-bottom: 0.5rem;
+  position: relative;
+  list-style-type: disc;
+  color: var(--text-light);
+}
+
+.goals-content {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.goals-intro, .goals-outro {
+  font-size: 1.25rem;
+  color: var(--primary-navy);
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.goals-outro {
+  margin-top: 2rem;
+  color: var(--primary-blue);
+}
+
+.goals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.goal-item {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  font-weight: 500;
+  color: var(--text-dark);
+  border-left: 4px solid var(--primary-blue);
+  text-align: left;
+}
+
+.bg-navy {
+  background-color: var(--primary-navy);
+}
+
+.text-white {
+  color: var(--white);
+}
+
+.text-light-accent::after {
+  background-color: var(--secondary-blue);
+}
+
+.message-box {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 3rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.message-content p {
+  margin-bottom: 1.25rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.message-sign {
+  margin-top: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.sign-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--secondary-blue);
+}
+
+.sign-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.sign-name {
+  font-size: 1.25rem !important;
+  font-weight: 700;
+  color: var(--secondary-blue);
+  margin-bottom: 0.25rem !important;
+}
+
+.sign-role {
+  color: #94a3b8;
+  font-size: 0.95rem !important;
+}
+
+@media (max-width: 768px) {
+  .message-box {
+    padding: 1.5rem;
+  }
+}
