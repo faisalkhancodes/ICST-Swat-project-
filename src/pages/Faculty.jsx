@@ -21,13 +21,6 @@ const facultyMembers = [
     image: "/pictures/hajirahman.png"
   },
 
-  {
-    name: "Engr: Faisal Khan",
-    designation: "Software Engineer",
-    qualification: "BS Software Engineering",
-    image: "/pictures/engrfaisalkhan.jpeg"
-  },
-
 
   {
     name: "Alludin Seb",

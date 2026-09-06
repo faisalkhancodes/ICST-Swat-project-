@@ -14,7 +14,7 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="container navbar-container">
         <NavLink to="/" className="navbar-logo" onClick={closeMenu}>
-          <img src="/pictures/icstlogo.png" alt="ICST Logo" className="logo-image" />
+          <img src="/pictures/logo.png" alt="ICST Logo" className="logo-image" />
           <div className="logo-text">
             <span className="college-name">ICST</span>
             <span className="college-full">Ideal College of Science & Technology</span>

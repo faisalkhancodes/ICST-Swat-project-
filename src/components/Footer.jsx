@@ -50,15 +50,18 @@ const Footer = () => {
           </ul>
         </div>
       </div>
+
       <div className="footer-bottom">
-        <p>&copy; {new Date().getFullYear()} Engr. Faisal Khan | ICST All Rights Reserved.</p>
+        <p>&copy; {new Date().getFullYear()} ICST All Rights Reserved.</p>
         <div style={{ marginTop: '1rem' }}>
-          <a href="https://iqrasofts.com" target="_blank" rel="noopener noreferrer" className="dev-badge">
-            Developed by <span>ifaisalkhan.com</span>
+          <a href="https://wa.me/923415009986" target="_blank" rel="noopener noreferrer" className="dev-badge" style={{ textDecoration: 'none', cursor: 'pointer' }}>
+            Developed by <span>Engr. Faisal Khan</span>
           </a>
         </div>
       </div>
     </footer>
+
+
   );
 };
 
